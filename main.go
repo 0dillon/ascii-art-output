@@ -52,7 +52,6 @@ func main() {
 
 func AsciiArt(inputText string, bannerType string) string {
 	bannerFile, err := os.ReadFile("banners/" + bannerType + ".txt")
-
 	if err != nil {
 		fmt.Print("Error: ", err)
 		return ""
